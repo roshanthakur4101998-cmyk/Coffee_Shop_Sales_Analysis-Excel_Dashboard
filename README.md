@@ -1,2 +1,10 @@
 # Coffee_Shop_Sales_Analysis-Excel_Dashboard
-This project focuses on analyzing coffee shop sales data using Microsoft Excel to uncover meaningful business insights and support data-driven decision-making.
+
+Project Objectives:
+
+Analyze overall sales and revenue performance.
+Identify monthly and daily sales trends.
+Evaluate top-performing products and categories.
+Understand customer purchasing patterns.
+Identify peak sales hours and busiest days.
+Develop an interactive dashboard to visualize key performance indicators (KPIs).
